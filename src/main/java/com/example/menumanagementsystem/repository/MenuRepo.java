@@ -8,7 +8,6 @@ import java.util.ArrayList;
 
 
 // DB 담당
-// TODO: MySQL 연결 해보기
 
 public interface MenuRepo extends CrudRepository<MenuEntity, Long> {
     @Override

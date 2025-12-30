@@ -5,16 +5,15 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
 import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.ToString;
+import lombok.Data;
 
 
 // Entity는 DB 구조 명시해주는 놈임
 
 @Entity
 @AllArgsConstructor
-@ToString
-@Getter
+// @Getter, @Setter, @RequiredArgsConstructor, @ToString, @EqualsAndHashCode을 한꺼번에 설정
+@Data
 public class MenuEntity {
     @Id
     @GeneratedValue
