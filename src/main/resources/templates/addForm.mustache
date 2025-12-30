@@ -1,0 +1,16 @@
+{{>layout/header}}
+
+<form class="container" action="/api/addmenu" method="post">
+    <div class="mb-3">
+        <label class="form-label" for="">상품명</label>
+        <input type="text" name="menuName" class="form-control">
+    </div>
+    <div class="mb-3">
+        <label class="form-label" for="">가격</label>
+        <input type="text" name="price" class="form-control">
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+    <a href="/list">돌아가기</a>
+</form>
+
+{{>layout/footer}}

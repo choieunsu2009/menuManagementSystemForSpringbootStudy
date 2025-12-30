@@ -1,0 +1,22 @@
+{{>layout/header}}
+
+
+<form class="container" action="/api/addmenu" method="post">
+{{#menu}}
+    <!--Back end로 id 값 넘겨주기 위함-->
+    <input type="hidden" name="id" value="{{id}}">
+
+    <div class="mb-3">
+        <label class="form-label" for="">상품명</label>
+        <input type="text" name="menuName" class="form-control" value="{{menuName}}">
+    </div>
+    <div class="mb-3">
+        <label class="form-label" for="">가격</label>
+        <input type="text" name="price" class="form-control" value="{{price}}">
+    </div>
+    <button type="submit" class="btn btn-primary">수정 확인</button>
+    <a href="/menu/{{id}}">돌아가기</a>
+{{/menu}}
+</form>
+
+{{>layout/footer}}

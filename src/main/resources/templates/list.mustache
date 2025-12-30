@@ -1,0 +1,31 @@
+{{>layout/header}}
+
+<div style="width: 80%; margin: 0 auto; padding-top: 10px">
+    <table class="table table-hover">
+        <thead>
+        <tr>
+            <th scope="col">id</th>
+            <th scope="col">이름</th>
+            <th scope="col">가격</th>
+            <th scope="col">삭제</th>
+        </tr>
+        </thead>
+        <tbody>
+            {{#menuList}}
+
+                <tr>
+                    <th scope="row">{{id}}</th>
+                    <td><a href="/menu/{{id}}">{{menuName}}</a></td>
+                    <td>{{price}}</td>
+                    <td>
+                        <form method="post" action="/api/delete/{{id}}">
+                            <button type="submit" class="btn btn-danger">삭제하기</button>
+                        </form>
+                    </td>
+                </tr>
+            {{/menuList}}
+        </tbody>
+    </table>
+</div>
+
+{{>layout/footer}}

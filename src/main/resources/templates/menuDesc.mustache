@@ -1,0 +1,20 @@
+{{>layout/header}}
+
+
+<div class="card" style="width: 80%; margin: 0 auto; padding-top: 10px">
+    {{#menu}}
+        <div class="card-header">
+            id.{{id}}
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">{{menuName}}</h5>
+            <p class="card-text">{{price}}</p>
+            <form method="post" action="/api/delete/{{id}}">
+                <a href="/menu/edit/{{id}}" class="btn btn-primary">수정하기</a>
+                <button type="submit" class="btn btn-danger">삭제하기</button>
+            </form>
+        </div>
+    {{/menu}}
+</div>
+
+{{>layout/footer}}
